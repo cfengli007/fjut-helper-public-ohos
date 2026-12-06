@@ -1,10 +1,9 @@
 {
-  "version": "2.6.1",
-  "versionCode": 26113,
-  "publishedAt": "2026-12-04",
-  "channel": "debug",
-  "notes": "- 修复点击卡片未跳到目标页面的问题：App 在后台时点卡片，页面切换不生效。\n\n> 测试渠道构建（debug 自更新链，不影响正式版）。\n\n补 heredoc PY 标记\n",
-  "hapUrl": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/hap-debug/fjut-helper-v2.6.1-debug-13.hap",
-  "hapUrlFallback": "https://github.com/cfengli007/fjut-helper-ohos/releases/download/v2.6.1-debug-13/fjut-helper-v2.6.1-debug-13.hap",
-  "hapSha256": "6f1945aac6b61e66e18269b5d200ae861af1e96888b08c080138762afb7d2a51"
+  "version": "3.0.0-debug-01",
+  "versionCode": 30001,
+  "notes": "云构建一键发布流程验证（测试渠道）",
+  "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.0.0-debug-01/fjut-native-v3.0.0-debug-01.hap",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/841589956",
+  "hapSha256": "d1948e70414806e6b2d7516564d128325c195fd664d981204427b7fdee780352",
+  "publishedAt": "2026-12-06"
 }

@@ -1,9 +1,9 @@
 {
-  "version": "2.6.1",
-  "versionCode": 51,
-  "publishedAt": "2026-12-04",
-  "notes": "- 修复点击卡片未跳到目标页面的问题：App 在后台时点卡片，页面切换不生效。\n\n---\n- 设置页新增调试模式：连点 7 次版本号开启，诊断相关功能归入其中，默认隐藏。",
-  "hapUrl": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/hap/fjut-helper-v2.6.1-ohos.hap",
-  "hapUrlFallback": "https://github.com/cfengli007/fjut-helper-ohos/releases/download/v2.6.1/fjut-helper-v2.6.1-ohos.hap",
-  "hapSha256": "b76c3a0cfd1fae790efea57e19ebf3851e34c07def158c3568068786993bdf53"
+  "version": "3.0.0",
+  "versionCode": 30000,
+  "notes": "鸿蒙原生版 3.0.0（鸿蒙正式版）\n\n本次是鸿蒙端的重构继任版本：由 Flutter 改为纯 ArkTS / ArkUI 原生实现。\n\n- 体积从 10.6 MB 降到 1.4 MB\n- 启动更快，界面由系统直接渲染\n- 功能与原鸿蒙版一致：课表、成绩、考试、校历、桌面卡片、自动登录\n- 界面为重新设计的原生版本，登录页与设置页已调整\n- 包名沿用 cn.fjut.fjut_app.ohos，可直接覆盖升级，无需卸载\n\n说明：安卓版本次未改动，仍为 Flutter 版。",
+  "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.0.0/fjut-native-v3.0.0.hap",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/841469143",
+  "hapSha256": "130e151193a9712064f809ee4e1f192c626597c047aa1e8460a007d48dcc2adf",
+  "publishedAt": "2026-12-06"
 }

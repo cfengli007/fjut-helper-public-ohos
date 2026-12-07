@@ -1,9 +1,9 @@
 {
   "version": "3.0.0",
-  "versionCode": 30005,
-  "notes": "鸿蒙原生版 3.0.0（30005）：重置入口并入关于卡并显示为警示红；登录前不再弹添加卡片引导；登录与进入 App 的等待明显缩短（数据并发拉取、写盘改异步）。",
+  "versionCode": 30006,
+  "notes": "鸿蒙原生版 3.0.0（30006）：以正式版 30000 为基线重建。修复进首页空白（并发缺会话互斥）；重置入口并入关于卡并显示警示红；登录前不再弹添加卡片引导；登录与进入 App 等待缩短。",
   "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.0.0/fjut-native-v3.0.0.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/844699196",
-  "hapSha256": "d3462f7873cc7f403a559b5fc16b9955e252da698d58d578a956ea24e0388fb0",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/844790016",
+  "hapSha256": "d8ab9a9c462ce507c8d775f74e4a6c902e9d55d8fa0d082e92066936eda48fbc",
   "publishedAt": "2026-12-07"
 }

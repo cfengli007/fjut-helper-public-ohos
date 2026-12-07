@@ -1,9 +1,9 @@
 {
   "version": "3.0.0",
-  "versionCode": 30000,
-  "notes": "鸿蒙版 v3.0.0",
+  "versionCode": 30002,
+  "notes": "鸿蒙原生版 3.0.0（更新补丁）\n\n- 设置页：重置应用数据移到「关于」卡上方，与退出登录拉开距离，避免误触\n- 桌面卡片：添加卡片会定位到对应卡片（今日课程/近期安排分别对应）；已添加的卡片会显示「已添加」\n- 修复若干细节问题\n\n安卓版本次未改动，仍为 Flutter 版。",
   "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.0.0/fjut-native-v3.0.0.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/841699879",
-  "hapSha256": "f5e8a839cec1b45ffa73c4b0d96038c7f62ab27bacc85171840b2af84d6eb022",
-  "publishedAt": "2026-12-06"
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/844223285",
+  "hapSha256": "d976c03b55f54988932fcc9a032eef5fa3e9016b411c378528b242e169185e6c",
+  "publishedAt": "2026-12-07"
 }

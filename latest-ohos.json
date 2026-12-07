@@ -1,9 +1,9 @@
 {
   "version": "3.0.0",
-  "versionCode": 30003,
-  "notes": "鸿蒙原生版 3.0.0（修正补丁）：登录页恢复浏览器辅助登录与服务条款；重置应用数据移到「关于」上方；桌面卡片添加时定位到对应卡片并显示「已添加」。安卓版本次未改动。",
+  "versionCode": 30004,
+  "notes": "鸿蒙原生版 3.0.0（30004）：修复应用图标显示为系统默认图标的问题；重置应用数据入口移到「关于」上方并与关于卡外观一致。安卓版本次未改动。",
   "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.0.0/fjut-native-v3.0.0.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/844460596",
-  "hapSha256": "c3d7210a21ca0d9f13e9041cd2f3c5a2731533e2327db1caea5de5e542d48fec",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/844631986",
+  "hapSha256": "02f164a581821383e50e550ebda5dee383b8265a24bd75621bcb91881726f019",
   "publishedAt": "2026-12-07"
 }

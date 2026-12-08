@@ -1,9 +1,9 @@
 {
-  "version": "3.0.0",
-  "versionCode": 30010,
-  "notes": "鸿蒙 3.0.0（30010）：桌面卡片不再显示已结束的考试（按结束时刻过滤，与 App 内一致）。",
-  "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.0.0/fjut-native-v3.0.0.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/849658688",
-  "hapSha256": "c340d0808abc9c5f329e7042407be99ab0add6ffbd572daf920c9566bd66f333",
+  "version": "3.1.0",
+  "versionCode": 62000,
+  "notes": "鸿蒙 3.1.0：更多功能（空教室/学业预警/学业情况 GPA）、课表导出系统日历、桌面长按快捷方式。",
+  "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.0/fjut-native-v3.1.0.hap",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/852095664",
+  "hapSha256": "52e47bcc03b70cdd4b17a4ef6d6f96f7398b41949e071aeb4308c41162fcee8b",
   "publishedAt": "2026-12-08"
 }

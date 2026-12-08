@@ -1,9 +1,9 @@
 {
   "version": "3.0.0",
-  "versionCode": 30009,
-  "notes": "鸿蒙原生版 3.0.0（30009）：应用内更新新增下载校验（大小下限 + sha256 核对），杜绝偶发下到错误的小体积安装包。",
+  "versionCode": 30010,
+  "notes": "鸿蒙 3.0.0（30010）：桌面卡片不再显示已结束的考试（按结束时刻过滤，与 App 内一致）。",
   "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.0.0/fjut-native-v3.0.0.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/845703018",
-  "hapSha256": "6de49bf588e47cb2b38acc05ef914fab4f0d622f5e6930e74232e5c5e1812c61",
-  "publishedAt": "2026-12-07"
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/849658688",
+  "hapSha256": "c340d0808abc9c5f329e7042407be99ab0add6ffbd572daf920c9566bd66f333",
+  "publishedAt": "2026-12-08"
 }

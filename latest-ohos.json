@@ -1,9 +1,9 @@
 {
   "version": "3.1.2",
-  "versionCode": 31307,
-  "notes": "3.1.2：更新下载改为流式直写（更稳）；修复 WebVPN 刷新导致空教室偶发失败；子页底部留白与全量列表；版本号语义修正。",
+  "versionCode": 31308,
+  "notes": "3.1.2：空教室支持校区/教学楼/楼层组合筛选；「更多」子页全屏（自动隐藏页签）。",
   "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.2/fjut-native-v3.1.2.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/856196058",
-  "hapSha256": "2eaef848e94d7806e237d7790deaaa79d2ec3f3ae4d40e28788c1c2d3eaca81a",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/856300886",
+  "hapSha256": "bbab4bd2eb3eddd9e59763653f81d8ca5f975311a08ad3cba5223eee35c5913e",
   "publishedAt": "2026-12-09"
 }

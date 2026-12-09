@@ -1,9 +1,9 @@
 {
-  "version": "3.1.2",
-  "versionCode": 62203,
-  "notes": "鸿蒙 3.1.2（62203）：修复「更多」子页按返回键直接退出应用——现在子页返回回更多入口，再按一次才退出。",
-  "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.2/fjut-native-v3.1.2.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/854196999",
-  "hapSha256": "c93523b56cf55d30cb1f17f16866b5a2e9807f786d72e5f1bf4fafc9ee47abd7",
+  "version": "4.0.0",
+  "versionCode": 40001,
+  "notes": "鸿蒙 4.0.0（版本编号归位）：更多子页、空教室查询、返回键修复同 3.1.2；versionCode 归位 40001。",
+  "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v4.0.0/fjut-native-v4.0.0.hap",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/854899897",
+  "hapSha256": "4f71af9e5643b6cdff6a37a382f2bcc06c264ff36e42146595edb1865b84f018",
   "publishedAt": "2026-12-09"
 }

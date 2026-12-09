@@ -1,9 +1,9 @@
 {
   "version": "3.1.1",
-  "versionCode": 31203,
-  "notes": "3.1.1：修复更新下载偶发失败（落盘路径）——下载完成即安装，不再有中间拷贝。",
+  "versionCode": 31204,
+  "notes": "3.1.1：学业页新增课程明细（已修/在读/计划未修）；空教室失败自动重试；修复更新下载的 CDN 版本错位。",
   "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.1/fjut-native-v3.1.1.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/855638977",
-  "hapSha256": "ce50e407b1f4e3347088980f631f98e2c3d9df7a22820c34efeae2f9f150039c",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/855803560",
+  "hapSha256": "a454406ae6db6bb5798bc851999220fbf89ada546bea66e5ee782e906db6a2dd",
   "publishedAt": "2026-12-09"
 }

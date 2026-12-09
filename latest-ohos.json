@@ -1,9 +1,9 @@
 {
   "version": "3.1.1",
-  "versionCode": 31204,
-  "notes": "3.1.1：学业页新增课程明细（已修/在读/计划未修）；空教室失败自动重试；修复更新下载的 CDN 版本错位。",
+  "versionCode": 31205,
+  "notes": "3.1.1：空教室修复——移除触发教务异常的分页字段；学业明细页。",
   "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.1/fjut-native-v3.1.1.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/855803560",
-  "hapSha256": "a454406ae6db6bb5798bc851999220fbf89ada546bea66e5ee782e906db6a2dd",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/855965706",
+  "hapSha256": "82eac71d875fe36a2025149fdbe9538eaa772563b91993bc410f6ca1920e332f",
   "publishedAt": "2026-12-09"
 }

@@ -1,9 +1,9 @@
 {
-  "version": "3.1.1",
-  "versionCode": 31206,
-  "notes": "3.1.1：移除无意义的课程明细聚合；保留 GPA 统计与学业预警。",
-  "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.1/fjut-native-v3.1.1.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/856018617",
-  "hapSha256": "25d3520717307d7e1d1258ce49aed9345155f7bae9e17cc11dc0bab42790bee5",
+  "version": "3.1.2",
+  "versionCode": 31307,
+  "notes": "3.1.2：更新下载改为流式直写（更稳）；修复 WebVPN 刷新导致空教室偶发失败；子页底部留白与全量列表；版本号语义修正。",
+  "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.2/fjut-native-v3.1.2.hap",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/856196058",
+  "hapSha256": "2eaef848e94d7806e237d7790deaaa79d2ec3f3ae4d40e28788c1c2d3eaca81a",
   "publishedAt": "2026-12-09"
 }

@@ -1,9 +1,9 @@
 {
   "version": "3.1.2",
-  "versionCode": 31312,
-  "notes": "3.1.2：空教室名称规整为「校区 · 教学楼 · 教室名」，统一符号、补全缺失楼名、修正楼层。",
+  "versionCode": 31313,
+  "notes": "3.1.2：课表地点补充校区（课程详情与日历导出）；空教室楼名去掉 #，名称更规整。",
   "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.2/fjut-native-v3.1.2.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/856811633",
-  "hapSha256": "2d962eef4d41f6e6e1a059cd68ef5a5d0b21ae23358e6637ad48277efa5260e9",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/856891781",
+  "hapSha256": "39fe915621d26c79e5c2b8690c4ab2ed31c21ea7078a08e1108197f8596818bd",
   "publishedAt": "2026-12-09"
 }

@@ -1,9 +1,9 @@
 {
   "version": "3.1.1",
-  "versionCode": 31201,
-  "notes": "3.1.1：学业页四格统计（通过/未通过/在读）修复；空教室会话半死自动恢复；自动登录加失败冷却防风控。",
+  "versionCode": 31202,
+  "notes": "3.1.1 补丁：空教室响应异常时自动尝试恢复会话。",
   "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.1/fjut-native-v3.1.1.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/855427766",
-  "hapSha256": "b7071779cb912693d4481be178d7bbdcb894e1c48c4d262e3833904b7311d139",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/855533024",
+  "hapSha256": "2fbb5d44f590d5704fd3d6326ce82e10c00bc28875d6d960e4b14fa8b49b2746",
   "publishedAt": "2026-12-09"
 }

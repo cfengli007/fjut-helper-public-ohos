@@ -1,9 +1,9 @@
 {
   "version": "3.1.1",
-  "versionCode": 31205,
-  "notes": "3.1.1：空教室修复——移除触发教务异常的分页字段；学业明细页。",
+  "versionCode": 31206,
+  "notes": "3.1.1：移除无意义的课程明细聚合；保留 GPA 统计与学业预警。",
   "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.1/fjut-native-v3.1.1.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/855965706",
-  "hapSha256": "82eac71d875fe36a2025149fdbe9538eaa772563b91993bc410f6ca1920e332f",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/856018617",
+  "hapSha256": "25d3520717307d7e1d1258ce49aed9345155f7bae9e17cc11dc0bab42790bee5",
   "publishedAt": "2026-12-09"
 }

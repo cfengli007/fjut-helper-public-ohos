@@ -1,9 +1,9 @@
 {
   "version": "3.1.2",
-  "versionCode": 31310,
-  "notes": "3.1.2：空教室改为全量数据（247间），筛选对所有教室生效；修复筛选chips不可见。",
+  "versionCode": 31311,
+  "notes": "3.1.2：下载失败自动重试；筛选chips可横滑；楼层判定按教室名修正。",
   "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.2/fjut-native-v3.1.2.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/856523674",
-  "hapSha256": "1d2519059880256e2c59ba08d1e8cd17258083ef457a37797e45b83a35e5ad24",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/856750951",
+  "hapSha256": "60669123b6c7187172346fbae8783326093722fda74e2dc17b52525f6a02a2a0",
   "publishedAt": "2026-12-09"
 }

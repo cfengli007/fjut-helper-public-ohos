@@ -1,9 +1,9 @@
 {
   "version": "3.1.2",
-  "versionCode": 62202,
-  "notes": "鸿蒙 3.1.2：更多改为子页（点进去才加载）；空教室查询修复（按节次查本周本周空教室）。",
+  "versionCode": 62203,
+  "notes": "鸿蒙 3.1.2（62203）：修复「更多」子页按返回键直接退出应用——现在子页返回回更多入口，再按一次才退出。",
   "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.2/fjut-native-v3.1.2.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/853981666",
-  "hapSha256": "d413e5e5e061306c5bba4002547982c1c9ca3d1bde3b1a89a57aa6863ac8f0b9",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/854196999",
+  "hapSha256": "c93523b56cf55d30cb1f17f16866b5a2e9807f786d72e5f1bf4fafc9ee47abd7",
   "publishedAt": "2026-12-09"
 }

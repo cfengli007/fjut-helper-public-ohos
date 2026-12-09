@@ -1,9 +1,9 @@
 {
   "version": "3.1.2",
-  "versionCode": 31308,
-  "notes": "3.1.2：空教室支持校区/教学楼/楼层组合筛选；「更多」子页全屏（自动隐藏页签）。",
+  "versionCode": 31309,
+  "notes": "3.1.2：修复应用内更新不落盘（恢复已验证实现）；空教室界面重做；移除学业模块。",
   "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.2/fjut-native-v3.1.2.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/856300886",
-  "hapSha256": "bbab4bd2eb3eddd9e59763653f81d8ca5f975311a08ad3cba5223eee35c5913e",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/856424908",
+  "hapSha256": "82da80ab9b22c1d2d3f9a62f9725ba51b8771c14ebedff7ede928cf4297ce5be",
   "publishedAt": "2026-12-09"
 }

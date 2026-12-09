@@ -1,9 +1,9 @@
 {
-  "version": "3.1.1",
-  "versionCode": 62101,
-  "notes": "鸿蒙 3.1.1：卡片 2×2 规格 + 文字不随系统字体；底栏第4页签改「更多」（校历/空教室/学业合并）；更多弹层打不开修复；设置页关于卡对齐；快捷方式文字修复。",
-  "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.1/fjut-native-v3.1.1.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/853626868",
-  "hapSha256": "80e1a1a8f474c5c0ff8720131466d9983afddbdf315ff4a7a44a4d91155b5572",
+  "version": "3.1.2",
+  "versionCode": 62202,
+  "notes": "鸿蒙 3.1.2：更多改为子页（点进去才加载）；空教室查询修复（按节次查本周本周空教室）。",
+  "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.2/fjut-native-v3.1.2.hap",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/853981666",
+  "hapSha256": "d413e5e5e061306c5bba4002547982c1c9ca3d1bde3b1a89a57aa6863ac8f0b9",
   "publishedAt": "2026-12-09"
 }

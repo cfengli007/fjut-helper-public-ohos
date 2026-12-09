@@ -1,9 +1,9 @@
 {
   "version": "3.1.2",
-  "versionCode": 31313,
-  "notes": "3.1.2：课表地点补充校区（课程详情与日历导出）；空教室楼名去掉 #，名称更规整。",
+  "versionCode": 31314,
+  "notes": "3.1.2：课表格与桌面卡片的课程地点也显示校区。",
   "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.2/fjut-native-v3.1.2.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/856891781",
-  "hapSha256": "39fe915621d26c79e5c2b8690c4ab2ed31c21ea7078a08e1108197f8596818bd",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/857251252",
+  "hapSha256": "d83e37ef023ed9c284541b4d55c45725a4af9d93615afc4eff9801ccdbe2ad24",
   "publishedAt": "2026-12-09"
 }

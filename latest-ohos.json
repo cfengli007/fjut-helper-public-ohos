@@ -1,9 +1,9 @@
 {
-  "version": "4.0.1",
-  "versionCode": 40102,
-  "notes": "4.0.1：修复学业/空教室会话过期仍显示登录页的问题（自动重登）；应用内更新下载改走国内直连代理，下载失败大幅减少。",
-  "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v4.0.1/fjut-native-v4.0.1.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/854975064",
-  "hapSha256": "58d997640b1b8055f9747762830a1b8ea974bd4b5118d19637fbe33372abe0b2",
+  "version": "3.1.0",
+  "versionCode": 31100,
+  "notes": "3.1.0：更多功能（空教室/学业/校历）子页；修复会话过期误报；版本编号重归 31100。",
+  "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.0/fjut-native-v3.1.0.hap",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/855207190",
+  "hapSha256": "a69b4a5fef5e424c5b757505f111a33a84971b10c98169a398cad34aef5103e8",
   "publishedAt": "2026-12-09"
 }

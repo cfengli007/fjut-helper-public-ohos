@@ -1,9 +1,9 @@
 {
-  "version": "3.1.0",
-  "versionCode": 31100,
-  "notes": "3.1.0：更多功能（空教室/学业/校历）子页；修复会话过期误报；版本编号重归 31100。",
-  "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.0/fjut-native-v3.1.0.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/855207190",
-  "hapSha256": "a69b4a5fef5e424c5b757505f111a33a84971b10c98169a398cad34aef5103e8",
+  "version": "3.1.1",
+  "versionCode": 31201,
+  "notes": "3.1.1：学业页四格统计（通过/未通过/在读）修复；空教室会话半死自动恢复；自动登录加失败冷却防风控。",
+  "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.1/fjut-native-v3.1.1.hap",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/855427766",
+  "hapSha256": "b7071779cb912693d4481be178d7bbdcb894e1c48c4d262e3833904b7311d139",
   "publishedAt": "2026-12-09"
 }

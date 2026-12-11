@@ -1,9 +1,8 @@
 {
-  "version": "3.1.2",
-  "versionCode": 31314,
-  "notes": "3.1.2：课表格与桌面卡片的课程地点也显示校区。",
-  "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.1.2/fjut-native-v3.1.2.hap",
-  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/857251252",
-  "hapSha256": "d83e37ef023ed9c284541b4d55c45725a4af9d93615afc4eff9801ccdbe2ad24",
-  "publishedAt": "2026-12-09"
+  "version": "3.0.0",
+  "versionCode": 30010,
+  "notes": "鸿蒙 3.0.0（30010）：桌面卡片不再显示已结束的考试（按结束时刻过滤，与 App 内一致）。",
+  "hapUrl": "https://github.com/cfengli007/fjut-helper-public-ohos/releases/download/v3.0.0/fjut-native-v3.0.0.hap",
+  "hapUrlFallback": "https://api.github.com/repos/cfengli007/fjut-helper-public-ohos/releases/assets/849658688",
+  "hapSha256": "c340d0808abc9c5f329e7042407be99ab0add6ffbd572daf920c9566bd66f333"
 }
